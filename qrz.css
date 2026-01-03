@@ -1,0 +1,97 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    font-size:12.8px
+    background-color: #f3f4f6;
+    color: #2d2d2d;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ddd;
+    margin-bottom: 30px;
+}
+
+em {
+    font-style: italic;
+    font-size:12.8px
+    color: #555;
+}
+
+table {
+    width: 100%;
+    font-size:12.8px
+    max-width: 1200px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+table thead th {
+    background-color: khaki;
+    color: #333;
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+    border-bottom: 1px solid #ddd;
+}
+
+table tbody td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    transition: background-color 0.3s;
+}
+
+table tbody tr:hover {
+    background-color: #f0e68c33; /* Subtle khaki hover effect */
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+table tbody tr:nth-child(odd) {
+    background-color: white;
+}
+
+img.responsive {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 10px 0;
+    transition: transform 0.3s;
+}
+
+img.responsive:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+}
+
+a {
+    color: #0077cc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #005499;
+}
+
+@media (max-width: 768px) {
+    table, th, td {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    body {
+        padding: 10px;
+    }
+}
+#t_bio.biodiv {background-color:#FFFFFF}
